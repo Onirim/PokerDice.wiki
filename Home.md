@@ -1,1 +1,5 @@
-![Screenshot_1_fr](https://github.com/Onirim/PokerDice/assets/20838877/0ee618dc-a6b0-4fac-ae66-d289f3d05646)
+PokerDice is an add-on for playing Poker with Dice in World of Warcraft!
+
+Todo:
+* Being able to reset the game (reset the pot or the pieces)
+* Being able to add some pieces for continue to play, time for a fun penalty, gain 2 pieces!
