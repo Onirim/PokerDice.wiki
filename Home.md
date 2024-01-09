@@ -1,6 +1,6 @@
 PokerDice is an add-on for playing Poker with Dice in World of Warcraft!
 
-![Capture d'écran 2024-01-02 134138](https://github.com/Onirim/PokerDice/assets/20838877/1f2ee925-b9e0-41b9-92da-0890193254b5)
+![image](https://github.com/Onirim/PokerDice/assets/20838877/a95363ba-609a-4dd6-8c6b-3d43987a1538)
 
 More informations later :)
 
